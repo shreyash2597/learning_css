@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Delights - Online Cake Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff8f0;
+    }
+    header {
+      background-color: #ff6f61;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #ff9f80;
+      padding: 0.5rem 2rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c') no-repeat center center;
+      background-size: cover;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .product {
+      background-color: white;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .product h3 {
+      margin: 0.5rem 0;
+    }
+    .product p {
+      color: #444;
+    }
+    .buy-btn {
+      background-color: #ff6f61;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sweet Delights</h1>
+    <p>Your Favorite Online Cake Shop</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Cakes</a>
+    <a href="#">Custom Orders</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Delicious Cakes Delivered to Your Doorstep!
+  </div>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1603034235309-94c85f7c6c6b" alt="Chocolate Cake">
+      <h3>Chocolate Truffle Cake</h3>
+      <p>₹499.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0" alt="Vanilla Cake">
+      <h3>Vanilla Cream Cake</h3>
+      <p>₹450.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484c5" alt="Red Velvet Cake">
+      <h3>Red Velvet Cake</h3>
+      <p>₹599.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sweet Delights. All rights reserved. | Contact: info@sweetdelights.com</p>
+  </footer>
+
+</body>
+</html>
